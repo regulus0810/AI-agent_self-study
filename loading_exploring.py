@@ -3,6 +3,8 @@ import librosa.display
 import matplotlib.pyplot as plt
 import numpy as np
 
+from datasets import load_dataset
+
 # 1. Load dataset from Hugging Face 
 minds = load_dataset("PolyAI/minds14", name="en-AU", split="train")
 print(minds[0])
